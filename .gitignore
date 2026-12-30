@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.trace-replay/
+trace-replay-comment.md
+trace-replay.sarif
+trace-replay-result.json
+.keep
+.env
+.DS_Store
